@@ -1,0 +1,35 @@
+{
+    "name": "La Familia Mexican Grill & Bar",
+    "address": "107 S 8th St, Hilbert, WI 54129, USA",
+    "phone": "+1 (920) 871\u20114061",
+    "rating": 4.4,
+    "reviews_count": 5,
+    "category": "Mexican / Mexican Grill & Bar",
+    "hours": {
+        "Monday": "Closed",
+        "Tuesday": "11:00 AM - 8:30 PM",
+        "Wednesday": "11:00 AM - 8:30 PM",
+        "Thursday": "11:00 AM - 8:30 PM",
+        "Friday": "11:00 AM - 8:30 PM",
+        "Saturday": "11:00 AM - 8:30 PM",
+        "Sunday": "11:00 AM - 8:30 PM"
+    },
+    "city": "Hilbert",
+    "state": "WI",
+    "country": "USA",
+    "social": {
+        "facebook": "https://www.facebook.com/La-Familia-Mexican-Grill-Bar-Hilbert-101823312604837"
+    },
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=La%20Familia%20Mexican%20Grill%20%26%20Bar&query_place_id=ChIJ38ZesvwLA4gRunbbji_3kjw",
+    "description": "A Mexican restaurant offering traditional Latin dishes with high customer ratings for taste and flavor. Currently only has a Facebook page, ideal for a new website to increase online visibility.",
+    "website_features": [
+        "Home page with high-quality dish images",
+        "Menu with prices",
+        "Contact info and Google Maps location",
+        "Business hours and available services (Dine-in, Takeaway, Delivery)",
+        "Gallery of restaurant and dishes",
+        "Buttons for WhatsApp ordering or direct call",
+        "Social media links",
+        "Responsive design for all devices"
+    ]
+}

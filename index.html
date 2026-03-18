@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Familia | Mexican Grill & Bar</title>
+    <meta name="description" content="Experience authentic Mexican cuisine at La Familia Mexican Grill & Bar in Hilbert, WI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Film Grain Overlay -->
+    <div class="film-grain"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-line"></div>
+            <span class="preloader-text">La Familia</span>
+            <div class="preloader-counter">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">
+                <span class="logo-main">La Familia</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#home" class="nav-link" data-text="Home">Home</a>
+                <a href="#about" class="nav-link" data-text="Story">Story</a>
+                <a href="#menu" class="nav-link" data-text="Menu">Menu</a>
+                <a href="#gallery" class="nav-link" data-text="Gallery">Gallery</a>
+                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+            </div>
+
+            <a href="tel:+19208714061" class="nav-cta">
+                <span>Reserve</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                </svg>
+            </a>
+
+            <button class="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-bg"></div>
+        <div class="mobile-menu-content">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">Story</a>
+            <a href="#menu" class="mobile-link">Menu</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="tel:+19208714061" class="mobile-cta">Call Now</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('images/1.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/4.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('images/5.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="line"></span>
+                <span class="text">Est. Hilbert, Wisconsin</span>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">
+                    <span class="title-word" data-delay="0">La</span>
+                    <span class="title-word" data-delay="1">Familia</span>
+                </span>
+                <span class="title-line">
+                    <span class="title-word italic" data-delay="2">Mexican</span>
+                    <span class="title-word" data-delay="3">Grill</span>
+                </span>
+            </h1>
+
+            <p class="hero-subtitle">
+                <span class="char-wrap">Authentic Flavors, Family Traditions</span>
+            </p>
+
+            <div class="hero-cta">
+                <a href="#menu" class="btn-primary">
+                    <span class="btn-text">Explore Menu</span>
+                    <span class="btn-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"/>
+                            <polyline points="19 12 12 19 5 12"/>
+                        </svg>
+                    </span>
+                </a>
+                <a href="tel:+19208714061" class="btn-outline">
+                    <span class="btn-text">Reserve Table</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+
+        <div class="hero-rating">
+            <div class="rating-stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span class="half">★</span>
+            </div>
+            <span class="rating-value">4.4</span>
+        </div>
+
+        <div class="hero-social">
+            <a href="https://www.facebook.com/La-Familia-Mexican-Grill-Bar-Hilbert-101823312604837" target="_blank">FB</a>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-inner">
+            <span>Tacos</span>
+            <span class="dot">◆</span>
+            <span>Burritos</span>
+            <span class="dot">◆</span>
+            <span>Enchiladas</span>
+            <span class="dot">◆</span>
+            <span>Margaritas</span>
+            <span class="dot">◆</span>
+            <span>Fajitas</span>
+            <span class="dot">◆</span>
+            <span>Quesadillas</span>
+            <span class="dot">◆</span>
+            <span>Tacos</span>
+            <span class="dot">◆</span>
+            <span>Burritos</span>
+            <span class="dot">◆</span>
+            <span>Enchiladas</span>
+            <span class="dot">◆</span>
+            <span>Margaritas</span>
+            <span class="dot">◆</span>
+            <span>Fajitas</span>
+            <span class="dot">◆</span>
+            <span>Quesadillas</span>
+            <span class="dot">◆</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img main reveal-img">
+                        <img src="images/2.png" alt="La Familia Interior">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <div class="about-img secondary reveal-img" data-delay="0.2">
+                        <img src="images/3.png" alt="Mexican Dishes">
+                        <div class="img-overlay"></div>
+                    </div>
+                    <div class="floating-badge">
+                        <span class="badge-number">5+</span>
+                        <span class="badge-text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="section-tag reveal-up">
+                        <span class="tag-line"></span>
+                        <span class="tag-text">Our Story</span>
+                    </div>
+                    
+                    <h2 class="section-title reveal-up" data-delay="0.1">
+                        Where Every Meal<br>
+                        <span class="italic">Feels Like Home</span>
+                    </h2>
+
+                    <div class="about-text reveal-up" data-delay="0.2">
+                        <p class="lead">Welcome to La Familia, where the heart of Mexico beats in every dish we serve.</p>
+                        <p>Nestled in the charming town of Hilbert, Wisconsin, our restaurant brings authentic Latin flavors crafted with love and tradition. Each recipe tells a story passed down through generations.</p>
+                    </div>
+
+                    <div class="about-features reveal-up" data-delay="0.3">
+                        <div class="feature-item">
+                            <span class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                                </svg>
+                            </span>
+                            <div class="feature-text">
+                                <strong>Premium Quality</strong>
+                                <span>Fresh ingredients daily</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </span>
+                            <div class="feature-text">
+                                <strong>Family Recipes</strong>
+                                <span>Generations of tradition</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#menu" class="text-link reveal-up" data-delay="0.4">
+                        <span>Discover Our Menu</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="menu-bg">
+            <div class="menu-bg-text">MENU</div>
+        </div>
+        
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag reveal-up">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">Our Menu</span>
+                </div>
+                <h2 class="section-title reveal-up" data-delay="0.1">
+                    Taste The<br><span class="italic">Tradition</span>
+                </h2>
+            </div>
+
+            <div class="menu-nav reveal-up" data-delay="0.2">
+                <button class="menu-tab active" data-category="appetizers">Starters</button>
+                <button class="menu-tab" data-category="mains">Mains</button>
+                <button class="menu-tab" data-category="tacos">Tacos</button>
+                <button class="menu-tab" data-category="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Appetizers -->
+                <div class="menu-category active" id="cat-appetizers">
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">01</span>
+                                <h3 class="menu-name">Guacamole Fresco</h3>
+                                <p class="menu-desc">Hand-smashed avocado, cilantro, lime, serrano peppers</p>
+                                <span class="menu-price">$8.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">02</span>
+                                <h3 class="menu-name">Queso Fundido</h3>
+                                <p class="menu-desc">Melted Chihuahua cheese, chorizo, warm tortillas</p>
+                                <span class="menu-price">$10.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">03</span>
+                                <h3 class="menu-name">Nachos Supreme</h3>
+                                <p class="menu-desc">Loaded nachos, beans, jalapeños, sour cream, choice of meat</p>
+                                <span class="menu-price">$12.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">04</span>
+                                <h3 class="menu-name">Elote Callejero</h3>
+                                <p class="menu-desc">Street corn, cotija cheese, chipotle mayo, lime</p>
+                                <span class="menu-price">$6.99</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Mains -->
+                <div class="menu-category" id="cat-mains">
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">01</span>
+                                <h3 class="menu-name">Carne Asada</h3>
+                                <p class="menu-desc">Grilled marinated skirt steak, rice, beans, guacamole</p>
+                                <span class="menu-price">$18.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">02</span>
+                                <h3 class="menu-name">Pollo en Mole</h3>
+                                <p class="menu-desc">Tender chicken, signature mole sauce, sesame seeds</p>
+                                <span class="menu-price">$16.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">03</span>
+                                <h3 class="menu-name">Sizzling Fajitas</h3>
+                                <p class="menu-desc">Choice of protein, peppers, onions, all the fixings</p>
+                                <span class="menu-price">$17.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">04</span>
+                                <h3 class="menu-name">Chile Relleno</h3>
+                                <p class="menu-desc">Stuffed poblano, cheese, ranchero sauce</p>
+                                <span class="menu-price">$15.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">05</span>
+                                <h3 class="menu-name">Camarones al Mojo</h3>
+                                <p class="menu-desc">Garlic butter shrimp, rice, grilled vegetables</p>
+                                <span class="menu-price">$19.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">06</span>
+                                <h3 class="menu-name">Enchiladas Suizas</h3>
+                                <p class="menu-desc">Three rolled tortillas, chicken, creamy tomatillo</p>
+                                <span class="menu-price">$14.99</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Tacos -->
+                <div class="menu-category" id="cat-tacos">
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">01</span>
+                                <h3 class="menu-name">Tacos de Calle</h3>
+                                <p class="menu-desc">Three street tacos, corn tortillas, onion, cilantro</p>
+                                <span class="menu-price">$11.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">02</span>
+                                <h3 class="menu-name">Fish Tacos</h3>
+                                <p class="menu-desc">Beer-battered fish, cabbage slaw, chipotle crema</p>
+                                <span class="menu-price">$13.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">03</span>
+                                <h3 class="menu-name">Burrito Grande</h3>
+                                <p class="menu-desc">Large flour tortilla, meat, rice, beans, cheese, pico</p>
+                                <span class="menu-price">$13.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">04</span>
+                                <h3 class="menu-name">Burrito Bowl</h3>
+                                <p class="menu-desc">All the goodness over cilantro lime rice</p>
+                                <span class="menu-price">$12.99</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-category" id="cat-drinks">
+                    <div class="menu-grid">
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">01</span>
+                                <h3 class="menu-name">Margarita Clásica</h3>
+                                <p class="menu-desc">Premium tequila, fresh lime, triple sec</p>
+                                <span class="menu-price">$9.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">02</span>
+                                <h3 class="menu-name">Horchata</h3>
+                                <p class="menu-desc">Traditional rice drink, cinnamon, vanilla</p>
+                                <span class="menu-price">$3.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">03</span>
+                                <h3 class="menu-name">Agua de Jamaica</h3>
+                                <p class="menu-desc">Refreshing hibiscus flower tea</p>
+                                <span class="menu-price">$3.99</span>
+                            </div>
+                        </article>
+                        <article class="menu-card">
+                            <div class="menu-card-inner">
+                                <span class="menu-number">04</span>
+                                <h3 class="menu-name">Mexican Beer</h3>
+                                <p class="menu-desc">Corona, Modelo, Dos Equis, Pacifico</p>
+                                <span class="menu-price">$5.99</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header centered">
+                <div class="section-tag reveal-up">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">Gallery</span>
+                </div>
+                <h2 class="section-title reveal-up" data-delay="0.1">
+                    Visual <span class="italic">Journey</span>
+                </h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-up" data-index="0">
+                    <img src="images/1.jpg" alt="Restaurant Ambiance">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">+</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-index="1" data-delay="0.1">
+                    <img src="images/2.png" alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">+</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-index="2" data-delay="0.2">
+                    <img src="images/3.png" alt="Delicious Food">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">+</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-index="3">
+                    <img src="images/4.jpg" alt="Signature Dishes">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">+</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-index="4" data-delay="0.1">
+                    <img src="images/5.jpg" alt="Dining Experience">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">+</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-index="5" data-delay="0.2">
+                    <img src="images/6.jpg" alt="Mexican Cuisine">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lightbox -->
+        <div class="lightbox">
+            <button class="lightbox-close">&times;</button>
+            <button class="lightbox-nav prev">&lsaquo;</button>
+            <button class="lightbox-nav next">&rsaquo;</button>
+            <div class="lightbox-content">
+                <img src="" alt="Gallery Image" class="lightbox-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section id="hours" class="hours">
+        <div class="hours-bg" style="background-image: url('images/6.jpg');"></div>
+        <div class="hours-overlay"></div>
+        
+        <div class="container">
+            <div class="hours-grid">
+                <div class="hours-content">
+                    <div class="section-tag reveal-up">
+                        <span class="tag-line"></span>
+                        <span class="tag-text">Visit Us</span>
+                    </div>
+                    <h2 class="section-title reveal-up" data-delay="0.1">
+                        Opening<br><span class="italic">Hours</span>
+                    </h2>
+                    
+                    <div class="hours-list reveal-up" data-delay="0.2">
+                        <div class="hours-item closed">
+                            <span class="day">Monday</span>
+                            <span class="line"></span>
+                            <span class="time">Closed</span>
+                        </div>
+                        <div class="hours-item">
+                            <span class="day">Tue - Sun</span>
+                            <span class="line"></span>
+                            <span class="time">11AM - 8:30PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-content">
+                    <h3 class="services-title reveal-up">We Offer</h3>
+                    <div class="services-grid reveal-up" data-delay="0.1">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                                    <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                                    <line x1="6" y1="1" x2="6" y2="4"/>
+                                    <line x1="10" y1="1" x2="10" y2="4"/>
+                                    <line x1="14" y1="1" x2="14" y2="4"/>
+                                </svg>
+                            </div>
+                            <span>Dine-In</span>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                    <line x1="3" y1="6" x2="21" y2="6"/>
+                                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                                </svg>
+                            </div>
+                            <span>Takeaway</span>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="1" y="3" width="15" height="13"/>
+                                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                                    <circle cx="5.5" cy="18.5" r="2.5"/>
+                                    <circle cx="18.5" cy="18.5" r="2.5"/>
+                                </svg>
+                            </div>
+                            <span>Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-tag reveal-up">
+                        <span class="tag-line"></span>
+                        <span class="tag-text">Contact</span>
+                    </div>
+                    <h2 class="section-title reveal-up" data-delay="0.1">
+                        Let's<br><span class="italic">Connect</span>
+                    </h2>
+
+                    <div class="contact-details reveal-up" data-delay="0.2">
+                        <div class="contact-item">
+                            <span class="contact-label">Location</span>
+                            <p>107 S 8th St<br>Hilbert, WI 54129</p>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+19208714061">+1 (920) 871-4061</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Social</span>
+                            <a href="https://www.facebook.com/La-Familia-Mexican-Grill-Bar-Hilbert-101823312604837" target="_blank">Facebook</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-cta reveal-up" data-delay="0.3">
+                        <a href="tel:+19208714061" class="btn-primary large">
+                            <span class="btn-text">Call to Reserve</span>
+                            <span class="btn-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=La%20Familia%20Mexican%20Grill%20%26%20Bar&query_place_id=ChIJ38ZesvwLA4gRunbbji_3kjw" target="_blank" class="btn-outline large">
+                            <span class="btn-text">Get Directions</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-map reveal-up" data-delay="0.2">
+                    <div class="map-wrapper">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2870.6814779476485!2d-88.15614658450693!3d44.13889987910876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8803fb2eb5ec6df!2s107%20S%208th%20St%2C%20Hilbert%2C%20WI%2054129!5e0!3m2!1sen!2sus!4v1635000000000!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            title="Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">La Familia</span>
+                    <p>Authentic Mexican Grill & Bar</p>
+                </div>
+                <div class="footer-nav">
+                    <a href="#home">Home</a>
+                    <a href="#about">Story</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Developed by <a href="mailto:zero2aura@gmail.com" class="developer-link">Zero2aura</a></p>
+                <p class="footer-location">107 S 8th St, Hilbert, WI 54129</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Elements -->
+    <a href="tel:+19208714061" class="fab-call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span class="fab-text">Call Now</span>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
